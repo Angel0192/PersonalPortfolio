@@ -35,14 +35,14 @@ export const experienceData = [
         id: 5,
         title: "Common Grounds Podcast",
         role: "Audio Engineering • Riverside",
-        timeline: "4 Months | Current",
+        timeline: "4 Months",
         description: "Led technical production for a weekly podcast, handling audio engineering, editing, and post-production."
     },
 
     {
         id: 6,
         title: "New Beginnings Lakeside Church",
-        timeline: "2 Months | Current",
+        timeline: "Current", 
         role: "Audio/Visual • ProPresenter",
         description: "Where technology meets purpose. I volunteer in the tech booth at New Beginnings Lakeside Church — proof that the best projects aren't always on a screen."
     },
