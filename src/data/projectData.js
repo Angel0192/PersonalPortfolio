@@ -1,13 +1,6 @@
 
 export const projectData = [
-    {
-        id: 1,
-        title: "Portfolio Website",
-        tech: "React • Vite • Github",
-        description: "My portfolio website that I will be making changes to ocassionally. Resume's can only hold so much, so why not make an entire archive of things that I've done?", 
-        link: "https://github.com/Angel0192/PersonalPortfolio",
-        media: []
-    },
+
 
     {
         id: 2,
