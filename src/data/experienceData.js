@@ -9,15 +9,15 @@ export const experienceData = [
 
     {
         id: 2,
-        title: "NSWC Crane | NREIP Intern (AIMM Project)",
+        title: "NWS Crane | NREIP Intern (AIMM Project)",
         role: "Embedded Systems and AI Intern",
         timeline: "Summer Internship",
-        description: "During my second summer with NSWC Crane, I was assigned to work in a cohort alongside Dr. Kevin Lee. Where I was given responsibilities for helping annotate a data model and getting rotors to work via PWM Signal on an Arduino Nano ESP32"
+        description: "During my second summer with NWS Crane, I was assigned to work in a cohort alongside Dr. Kevin Lee. Where I was given responsibilities for helping annotate a data model and getting rotors to work via PWM Signal on an Arduino Nano ESP32"
     },
 
     {
         id: 3,
-        title: "NSWC Crane | SEAP Intern",
+        title: "NWS Crane | SEAP Intern",
         role: "Embedded Systems Intern",
         timeline: "Summer Internship",
         description: "During this internship, I worked with Click PLC. Where I was introducted to Ladder Logic and C-More HMI's"
