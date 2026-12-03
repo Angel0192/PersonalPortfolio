@@ -49,10 +49,10 @@
 }
 
 .hero-description {
-  font-size: 1.1rem;
-  color: #8892b0;
-  font-style: italic;
-  margin-bottom: 0.5rem;
+  font-size: 23px;
+  color: white;
+  font-style: bold;
+  margin: 0.5;
   font-weight: 400;
 }
 
@@ -60,7 +60,6 @@
   font-size: 1.2rem;
   color: #94a3b8;
   max-width: 600px;
-  margin: 0 auto 30px auto;
   font-style: italic;
 }
 
@@ -80,11 +79,11 @@
 }
 
 
-.hero-btn-group a{
+.hero-quote-btn{
   text-align: center;
   border-radius: 8px;
   display: inline-block;
-  background-color: blue;
+  background-color: #328bf7;
   color: white;
   height: 50px;
   width: 185px;
@@ -92,10 +91,48 @@
   text-decoration: none;
 }
 
+.hero-quote-btn:hover{
+  text-align: center;
+  border-radius: 8px;
+  display: inline-block;
+  background-color: #328bf7;
+  color: white;
+  height: 50px;
+  width: 185px;
+  align-content: center;
+  text-decoration: none;
+}
+
+.hero-work-btn{
+  text-align: center;
+  border-radius: 8px;
+  display: inline-block;
+  border: 2px solid #328bf7;
+  color:  #328bf7;
+  height: 50px;
+  width: 185px;
+  align-content: center;
+  text-decoration: none;
+}
+
+.hero-work-btn:hover{
+  background: rgba(96, 165, 250, 0.1);
+  color:  #328bf7;
+}
+
 .hero-btn-group {
   display: flex;
   gap: 12px;
   margin-top: 20px;
+}
+
+.hero-resume {
+  text-decoration: underline;
+  padding-top: 5px;
+}
+
+.hero-resume a{
+  color: #94a3b8;
 }
 
 @media (max-width: 968px) {

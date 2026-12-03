@@ -18,8 +18,9 @@ export default function Hero() {
           {/* Hero Lower Section*/}
           <div className='resumeH'>
             <p className="hero-description">
-              Transforming complex problems into elegant software solutions.
+              I build simple websites and sales dashboards that help restuaunts and small business get found and know their numbers.
             </p>
+
             <p className="hero-subtitle">
               Computer Science @ USI • President of ACM
             </p>
@@ -27,16 +28,23 @@ export default function Hero() {
             {/* Resume download and GitHub button*/}
             <div className='hero-btn-group'>
 
-              <a href={resumePdf} download>
-                Download Resume
+              <a className='hero-quote-btn' href={'#services'}>
+                Get a Free Quote
               </a>
               
-              <a href={"https://github.com/Angel0192"} target="_blank" rel="noopener noreferrer">
-                View Projects
+              <a className='hero-work-btn' href={"https://github.com/Angel0192"} target="_blank" rel="noopener noreferrer">
+                See My Work
+              </a>
+            </div>
+            
+            <div className='hero-resume'>
+              <a href={resumePdf} download>
+                Download Resume (PDF)
               </a>
             </div>
           </div>
         </div>
+
         {/* Hero Image */}
         <div className="hero-image-wrapper">
           <img src={linkedIn} className="hero-photo" alt='Angel Ortega-Lopez' />
