@@ -5,6 +5,7 @@ import Navbar from './components/Navbar/Web/navbar.js'
 import Projects from './views/Projects/Projects.js';
 import Skills from './views/Skills/Skills.js';
 import MobileNav from './components/Navbar/Mobile/MobileNav.js';
+import Services from './views/Services/Services.js';
 
 export default function App() {
     return (
@@ -15,19 +16,17 @@ export default function App() {
             {/* Hero Section*/}
             <Hero />
 
+            {/* Services Section */}
+            <Services />
+
+            {/* Projects Section */}
+            <Projects />
+
             {/* Experience Section */}
             <Experience />
 
             {/* Skills Section */}
             <Skills />
-
-            {/* Projects Section */}
-            <Projects />
-
-            {/* Campus Engagement Section*/}
-            <section id='campusEngage'>
-
-            </section>
 
             {/* Contact Me*/}
             <Contact />

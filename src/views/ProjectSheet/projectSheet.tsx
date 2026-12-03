@@ -23,7 +23,7 @@ const ProjectSheet = ({ title, tech, description, link, media, onClose }: Projec
                     </div>
 
                     {/* Carousel */}
-                    {title === "Portfolio Website" ? null : media.length >= 1 ? (
+                    {media.length >= 1 ? (
                         <Carousel className="project-sheet-images">
                         <div className="project-sheet-images-clip">
                             <CarouselContent>
@@ -45,7 +45,7 @@ const ProjectSheet = ({ title, tech, description, link, media, onClose }: Projec
                         <CarouselDots />
                     </Carousel>
                     ): (
-                        <div className="project-sheet-description" >[This project does not yet have any media]</div>
+                        <div className="project-sheet-description" >[No screenshots yet. Check back soon!]</div>
                     )}
                     
 

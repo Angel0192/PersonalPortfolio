@@ -1,0 +1,51 @@
+.service-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    transition: border-color 0.3s ease;
+}
+
+.service-card:hover {
+    border: 1px dashed #34d399 ;
+}
+
+.service-title {
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.service-card-description,
+.service-card h3 {
+    font-weight: 400;
+    color: #e2ebf8;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* Checkmark list */
+.service-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.service-list li {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    padding: 6px 0 6px 22px;
+    position: relative;
+}
+
+.service-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #60a5fa;
+    font-weight: 700;
+}
+
