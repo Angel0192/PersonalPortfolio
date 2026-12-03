@@ -1,5 +1,5 @@
 import linkedIn from '../../assets/pictures/linkedin.JPG'
-import resumePdf from '../../../src/assets/Angel_Lopez_Resume.pdf';
+import resumePdf from '../../../dist/assets/Angel_Lopez_Master_Resume.pdf';
 import './Hero.css'
 
 
