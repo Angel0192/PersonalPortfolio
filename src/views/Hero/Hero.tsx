@@ -18,7 +18,7 @@ export default function Hero() {
           {/* Hero Lower Section*/}
           <div className='resumeH'>
             <p className="hero-description">
-              I build simple websites and sales dashboards that help restuaunts and small business get found and know their numbers.
+              I build simple websites and sales dashboards that help restaurants and small businesses get found and know their numbers.
             </p>
 
             <p className="hero-subtitle">

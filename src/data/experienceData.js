@@ -2,9 +2,9 @@ export const experienceData = [
     {
         id: 1,
         title: "ProgressiveHealth Internship",
-        role: "Junior Application Developer ",
+        role: "Junior Application Developer",
         timeline: "Nov 2025 – Apr 2026",
-        description: "During this Fall through Spring Semester Internship, I was able to learn and pick up React for app/web development. I was tasked with creating SQL SPROCS and understanding system archictectures",
+        description: "During this fall-through-spring semester internship, I picked up React for app and web development. I was tasked with writing SQL stored procedures and learning the company's system architecture.",
     },
 
     {
@@ -12,7 +12,7 @@ export const experienceData = [
         title: "NWS Crane | NREIP Intern (AIMM Project)",
         role: "Embedded Systems and AI Intern",
         timeline: "Summer Internship",
-        description: "During my second summer with NWS Crane, I was assigned to work in a cohort alongside Dr. Kevin Lee. Where I was given responsibilities for helping annotate a data model and getting rotors to work via PWM Signal on an Arduino Nano ESP32"
+        description: "During my second summer with NWS Crane, I was assigned to a cohort working alongside Dr. Kevin Lee, where I helped annotate data for an AI model and got rotors working via PWM signals on an Arduino Nano ESP32."
     },
 
     {
@@ -20,7 +20,7 @@ export const experienceData = [
         title: "NWS Crane | SEAP Intern",
         role: "Embedded Systems Intern",
         timeline: "Summer Internship",
-        description: "During this internship, I worked with Click PLC. Where I was introducted to Ladder Logic and C-More HMI's"
+        description: "During this internship, I worked with Click PLCs, where I was introduced to ladder logic and C-more HMIs."
     },
 
     {
@@ -28,7 +28,7 @@ export const experienceData = [
         title: "El Mazatlan",
         role: "Waiter / Assistant Manager",
         timeline: "Aug 2020 – Aug 2024",
-        description: "Growing up in my families resturaunt, I was blessed with the opportunity to have many of my professional skills start developing here with handling customer service.",
+        description: "Growing up in my family's restaurant, I was blessed with the opportunity to develop many of my professional skills here, starting with customer service.",
     },
 
     {

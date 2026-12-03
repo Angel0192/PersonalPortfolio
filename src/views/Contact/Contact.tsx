@@ -8,7 +8,7 @@ export default function Contact() {
       <div className="contact-container">
 
         <div className="contact-info">
-          <h3>Need a clearer a website or a look at your sales?</h3>
+          <h3>Need a website or a clearer look at your sales?</h3>
           <br />
           <p>
             Tell me a little about your business and what you need. I'll get back to you within a couple of days with ideas and a free quote. No pressure, no jargon.
