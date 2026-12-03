@@ -30,7 +30,7 @@ const projects = [
         status: "in-progress",
         title: "ACM @ USI Website",
         tech: "React • Figma • Git",
-        description: "As ACM chapter president, I'm leading a student dev team building our chapter's website to showcase student projects, club work, and faculty research. We plan in Figma, track tasks like a real client project, and build in React with Git.",
+        description: "As ACM chapter president, I'm leading a student dev team building our chapter's website to showcase student projects, club work, and faculty research. I designed the UI in Figma, coordinate tasks through Discord, and teach members Git workflows and React as we build.",
         mediaFolder: "ACM",
     },
     {
@@ -80,7 +80,7 @@ const projects = [
         status: "done",
         title: "Expense Tracking iOS App",
         tech: "Swift • iOS Development",
-        description: "Built with a focus on User Experience (UX) and data visualization, this iOS app utilizes Swift to provide real-time spending analytics. I implemented custom logic for budget forecasting and used SwiftUI to create a fluid, responsive interface that turns raw financial data into actionable visual insights.",
+        description: "Built with a focus on User Experience (UX) and data visualization, this iOS app was my entry in Apple's global Swift Student Challenge. It uses Swift to provide real-time spending analytics. I implemented custom logic for budget forecasting and used SwiftUI to create a fluid, responsive interface that turns raw financial data into actionable visual insights.",
         mediaFolder: "Expense",
     },
     {
@@ -98,9 +98,27 @@ const projects = [
         status: "done",
         title: "Swerve Drive Control System",
         tech: "Java • Robotics Programming",
-        description: "I led my team’s high-stakes transition from traditional Tank Drive to a 4-module Holonomic Swerve system. This wasn't just a hardware swap—it required implementing complex trigonometric vector math in Java to synchronize independent steering and drive motors. I utilized PID controllers to eliminate mechanical latency, giving the robot 360° field-oriented maneuverability. (There are a lot of test videos!)",
+        description: "For my FIRST Robotics team's competition robot, I led our high-stakes transition from traditional Tank Drive to a 4-module Holonomic Swerve system. This wasn't just a hardware swap—it required implementing complex trigonometric vector math in Java to synchronize independent steering and drive motors. I utilized PID controllers to eliminate mechanical latency, giving the robot 360° field-oriented maneuverability. (There are a lot of test videos!)",
         link: "https://github.com/Angel0192/HiFi_2024_Code",
         mediaFolder: "SwerveDrive",
+    },
+    {
+        id: "young-adult-tuesday-night-app",
+        section: "other",
+        status: "in-progress",
+        title: "Young Adult Tuesday Night App",
+        tech: "React Native • JavaScript",
+        description: "A cross-platform mobile app I'm building, front end and back end, for the Young Adult Tuesday Night group, targeting release on the App Store.",
+        mediaFolder: "YoungAdultTuesdayNight",
+    },
+    {
+        id: "usilang-interpreter",
+        section: "other",
+        status: "in-progress",
+        title: "USILang Interpreter",
+        tech: "Python • Interpreters",
+        description: "I'm building an interpreter pipeline in Python for USILang, a custom programming language.",
+        mediaFolder: "USILang",
     },
 ]
 

@@ -6,6 +6,7 @@ import Projects from './views/Projects/Projects.js';
 import Skills from './views/Skills/Skills.js';
 import MobileNav from './components/Navbar/Mobile/MobileNav.js';
 import Services from './views/Services/Services.js';
+import Leadership from './views/Leadership/Leadership.js';
 
 export default function App() {
     return (
@@ -24,6 +25,9 @@ export default function App() {
 
             {/* Experience Section */}
             <Experience />
+
+            {/* Leadership & Honors Section */}
+            <Leadership />
 
             {/* Skills Section */}
             <Skills />

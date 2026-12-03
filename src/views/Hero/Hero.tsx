@@ -1,5 +1,5 @@
 import linkedIn from '../../assets/pictures/linkedin.JPG'
-import resumePdf from '../../../dist/assets/Angel_Lopez_Master_Resume.pdf';
+import resumePdf from '../../assets/Angel_Lopez_Master_Resume.pdf';
 import './Hero.css'
 
 
@@ -22,7 +22,7 @@ export default function Hero() {
             </p>
 
             <p className="hero-subtitle">
-              Computer Science @ USI • President of ACM
+              Computer Science @ USI • President of ACM <br/> Bilingual (English/Spanish)
             </p>
 
             {/* Resume download and GitHub button*/}
