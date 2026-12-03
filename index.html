@@ -6,6 +6,20 @@
     <title>Angel Lopez | Portfolio</title>
   </head>
   <body>
+    <!--
+      Hidden copy of the contact form so Netlify detects it at deploy time.
+      React renders the real form, which Netlify can't see. Field names must match Contact.tsx.
+    -->
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="text" name="businessName" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <select name="service"></select>
+      <textarea name="message"></textarea>
+      <input name="bot-field" />
+    </form>
+
     <div id="root"></div>
     <script type="module" src="./src/main.jsx"></script>
   </body>
