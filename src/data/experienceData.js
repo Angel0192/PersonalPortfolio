@@ -27,7 +27,7 @@ export const experienceData = [
         id: 4,
         title: "El Mazatlan",
         role: "Assistant Manager",
-        timeline: "Aug 2020 – Aug 2024",
+        timeline: "Aug 2018 – Aug 2024",
         description: "Growing up in my family's restaurant, I was blessed with the opportunity to develop many of my professional skills here, starting with customer service.",
     },
 
