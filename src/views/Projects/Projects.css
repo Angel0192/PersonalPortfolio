@@ -7,12 +7,31 @@
   width: 100%;
 }
 
+/* Flex instead of grid so a row that isn't full (1 or 2 cards) stays centered */
 .projects-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 30px;
   text-align: center;
   align-items: stretch;
+}
+
+/* 3 per row: each card is a third of the row minus its share of the two 30px gaps */
+.projects-grid > .project-card {
+  flex: 0 1 calc((100% - 60px) / 3);
+}
+
+.projects-group {
+  margin-bottom: 70px;
+}
+
+.projects-subheading {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #60a5fa;
+  text-align: center;
+  margin-bottom: 30px;
 }
 
 .section-heading {
@@ -25,7 +44,7 @@
   .projects-container {
     padding: 40px 5%;
   }
-  .projects-grid {
-    grid-template-columns: 1fr;
+  .projects-grid > .project-card {
+    flex-basis: 100%;
   }
 }

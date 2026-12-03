@@ -17,7 +17,7 @@ export default function Contact() {
           <div className="contact-grid">
             {socialLinks.map((item, index) => (
               <a key={index} href={item.link} target="_blank" rel="noopener noreferrer" className="contact-card">
-                <span className="contact-icon">{item.icon}</span>
+                <span className="contact-icon">{item.icon} </span>
                 <span className="contact-label">{item.label}</span>
               </a>
             ))}
