@@ -123,6 +123,7 @@
 
 .hero-quote-btn:hover {
   background-color: #2563eb;
+  color: white;
 }
 
 .hero-work-btn {
@@ -132,6 +133,7 @@
 
 .hero-work-btn:hover {
   background: rgba(96, 165, 250, 0.1);
+  color: white;
 }
 
 .hero-resume {
