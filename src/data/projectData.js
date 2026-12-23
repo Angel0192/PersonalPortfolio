@@ -20,6 +20,8 @@ import mediaFolders from 'virtual:project-media'
   status:   "in-progress" | "coming-soon" | "done" (badge only shows if not "done")
   link:     optional GitHub / live site link
   hideView: true hides the View button on the card
+  caseStudy: optional { sections: [{ heading, body?, bullets?, numbered? }], note? }
+            shown below the carousel in the project popup
 */
 
 const projects = [
@@ -36,11 +38,54 @@ const projects = [
     {
         id: "rockin-chicken",
         section: "client",
-        status: "in-progress",
-        title: "Rockin Chicken Sales Dashboard",
-        tech: "Power BI • Tableau Prep • POS Data",
-        description: "Took raw point-of-sale exports from Rockin Chicken, a local Evansville restaurant, cleaned them in Tableau Prep, and built a Power BI dashboard showing top sellers, busiest days and hours, and sales trends.",
+        status: "done",
+        title: "Rockin' Chicken Sales Dashboard",
+        tech: "Power BI • Tableau Prep • DAX",
+        description: "I turned 2.5 years of raw point-of-sale data from Rockin' Chicken, a local Evansville restaurant, into a Power BI dashboard that shows when customers buy, what they buy, and how they order.",
         mediaFolder: "RockinChicken",
+        caseStudy: {
+            sections: [
+                {
+                    heading: "The Goal",
+                    body: "Help Rockin' Chicken's management make staffing, menu, and promotion decisions using their own sales data from May 2024 to November 2026.",
+                },
+                {
+                    heading: "Cleaning the Data",
+                    body: "I used Tableau Prep to turn the POS export into three clean tables (orders, items, and payments).",
+                    bullets: [
+                        "Removed customer names, phone numbers, and card info before any analysis",
+                        "Kept only completed orders, removing 202 cancelled orders and 385 voided items",
+                        "Attached add-ons to each item so their sales could be measured",
+                        "Grouped 105 menu items into categories that match the restaurant's menu",
+                    ],
+                },
+                {
+                    heading: "Building the Dashboard",
+                    body: "In Power BI, I built a star schema with a Dates table and wrote DAX measures for food sales, order count, average ticket, and add-on sales.",
+                },
+                {
+                    heading: "What I Found",
+                    bullets: [
+                        "Lunch (11AM–2PM) brings in about 42% of orders, and Friday is the busiest day",
+                        "Sandwiches, platters, chicken, and bowls make up 61% of food sales",
+                        "Add-ons bring in about 1 of every 6 dollars",
+                        "In-store makes up about 94% of sales, but online orders have the highest average ticket and the drive-thru has the lowest",
+                    ],
+                },
+                {
+                    heading: "My Recommendations",
+                    numbered: true,
+                    bullets: [
+                        "Schedule the most staff for 11AM–2PM, especially on Fridays",
+                        "Train staff, especially at the drive-thru, to offer drinks and add-ons",
+                        "Promote online and delivery ordering",
+                        "Expand the lunch specials and the loyalty program",
+                        "Run a winter promotion for November and December",
+                    ],
+                },
+            ],
+            note: "CIS 333 class project built with real POS data, shared with the owner's permission.",
+        },
     },
 
     // ---------- More Things I've Built ----------

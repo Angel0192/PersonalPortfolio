@@ -9,7 +9,7 @@ const STATUS_LABELS = {
     "coming-soon": "Coming Soon",
 }
 
-const ProjectCard = ({ title, tech, description, media, link, status, hideView }: ProjectCardProps) => {
+const ProjectCard = ({ title, tech, description, media, link, status, hideView, caseStudy }: ProjectCardProps) => {
     const [sheetOpen, setSheetOpen] = useState(false)
     const statusLabel = STATUS_LABELS[status]
 
@@ -37,6 +37,7 @@ const ProjectCard = ({ title, tech, description, media, link, status, hideView }
                         description={description}
                         link={link}
                         media={media}
+                        caseStudy={caseStudy}
                         onClose={() => setSheetOpen(false)}
                     />
                 )}

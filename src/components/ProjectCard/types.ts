@@ -3,6 +3,18 @@ export interface ProjectMedia {
     src: string
 }
 
+export interface CaseStudySection {
+    heading: string
+    body?: string
+    bullets?: string[]
+    numbered?: boolean
+}
+
+export interface CaseStudy {
+    sections: CaseStudySection[]
+    note?: string
+}
+
 export type ProjectStatus = "in-progress" | "coming-soon" | "done"
 
 export interface ProjectCardProps {
@@ -13,4 +25,5 @@ export interface ProjectCardProps {
     media: ProjectMedia[]
     status?: ProjectStatus
     hideView?: boolean
+    caseStudy?: CaseStudy
 }
