@@ -23,6 +23,12 @@
     padding: 32px;
     position: relative;
     animation: slideUp 0.25s ease-out;
+    scrollbar-width: none; /* hide the scrollbar, content still scrolls */
+}
+
+/* Safari versions without scrollbar-width support */
+.project-sheet::-webkit-scrollbar {
+    display: none;
 }
 
 /* ===== Close Button ===== */
