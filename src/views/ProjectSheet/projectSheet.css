@@ -156,6 +156,51 @@
     display: block;
 }
 
+/* ===== Case Study ===== */
+.case-study {
+    border-top: 1px solid rgba(91, 141, 239, 0.15);
+    padding-top: 20px;
+    margin-bottom: 24px;
+}
+
+.case-study-section {
+    margin-bottom: 20px;
+}
+
+.case-study-heading {
+    color: #5b8def;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.case-study-body {
+    color: #b8c0d4;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.case-study-list {
+    color: #b8c0d4;
+    line-height: 1.6;
+    padding-left: 20px;
+}
+
+ul.case-study-list { list-style: disc; }
+ol.case-study-list { list-style: decimal; }
+
+.case-study-list li {
+    margin-bottom: 4px;
+}
+
+.case-study-note {
+    color: #6b7390;
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
 /* ===== GitHub / View Project Button ===== */
 .project-sheet-gitlink {
     text-align: center;

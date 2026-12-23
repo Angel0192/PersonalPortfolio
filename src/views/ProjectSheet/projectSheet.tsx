@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/carousel"
 import CarouselDots from "../../components/ui/carouselDots"
 
-const ProjectSheet = ({ title, tech, description, link, media, onClose }: ProjectSheetProps) => {
+const ProjectSheet = ({ title, tech, description, link, media, caseStudy, onClose }: ProjectSheetProps) => {
     return createPortal(
         <div className="project-sheet-overlay">
             <div className="project-sheet">
@@ -51,6 +51,27 @@ const ProjectSheet = ({ title, tech, description, link, media, onClose }: Projec
 
                     {/* Description */}
                     <div className="project-sheet-description">{description}</div>
+
+                    {/* Case Study */}
+                    {caseStudy && (
+                        <div className="case-study">
+                            {caseStudy.sections.map((section) => {
+                                const List = section.numbered ? 'ol' : 'ul'
+                                return (
+                                    <section key={section.heading} className="case-study-section">
+                                        <h4 className="case-study-heading">{section.heading}</h4>
+                                        {section.body && <p className="case-study-body">{section.body}</p>}
+                                        {section.bullets && (
+                                            <List className="case-study-list">
+                                                {section.bullets.map((item) => <li key={item}>{item}</li>)}
+                                            </List>
+                                        )}
+                                    </section>
+                                )
+                            })}
+                            {caseStudy.note && <p className="case-study-note">{caseStudy.note}</p>}
+                        </div>
+                    )}
 
                     {/* GitHub Button */}
                     {link && (

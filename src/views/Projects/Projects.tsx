@@ -25,6 +25,7 @@ export default function Projects() {
                                     link={project.link}
                                     status={project.status}
                                     hideView={project.hideView}
+                                    caseStudy={project.caseStudy}
                                 />
                             ))}
                         </div>
